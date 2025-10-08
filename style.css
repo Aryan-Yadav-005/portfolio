@@ -1,0 +1,15 @@
+html {
+  scroll-behavior: smooth;
+}
+
+/* Optional: custom theme toggle smooth transition */
+body {
+  transition: background 0.4s ease, color 0.4s ease;
+}
+img {
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aryan | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-100 text-gray-800 font-sans">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full top-0 left-0 z-10">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-blue-600">Aryan</h1>
+        <div>
+          <a href="#about" class="mx-3 hover:text-blue-600">About</a>
+          <a href="#projects" class="mx-3 hover:text-blue-600">Projects</a>
+          <a href="#contact" class="mx-3 hover:text-blue-600">Contact</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex flex-col justify-center items-center text-center px-4" id="home">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm Aryan 👋</h2>
+      <p class="text-lg md:text-xl text-gray-600 mb-6">
+        Aspiring AI Developer | Electronics & Telecommunication Engineer
+      </p>
+      <a href="#projects" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition">
+        View My Work
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+      <div class="max-w-4xl mx-auto px-4 text-center">
+        <h2 class="text-3xl font-bold mb-4">About Me</h2>
+        <p class="text-gray-600">
+          I'm an ENTC engineering student passionate about Artificial Intelligence and software development.
+          I enjoy learning about AI, coding, and creating digital projects that make life easier.
+        </p>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-gray-50">
+      <div class="max-w-6xl mx-auto px-4">
+        <h2 class="text-3xl font-bold text-center mb-10">Projects</h2>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold mb-2">AI Chatbot</h3>
+            <p class="text-gray-600">A Python-based chatbot that interacts naturally using NLP APIs.</p>
+          </div>
+          <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold mb-2">Portfolio Website</h3>
+            <p class="text-gray-600">This very website built using HTML, Tailwind CSS, and JavaScript!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- Contact Section -->
+<section id="contact" class="py-16 bg-white text-center">
+  <h2 class="text-3xl font-bold mb-4">Contact Me</h2>
+  <p class="text-gray-600 mb-6">Let’s connect and collaborate!</p>
+
+  <!-- Social Links -->
+  <div class="flex justify-center gap-8 text-3xl mb-6">
+    <a href="https://github.com/Aryan-005" target="_blank" class="text-gray-700 hover:text-blue-600 transition">
+      <i class="fab fa-github"></i>
+    </a>
+    <a href="https://www.linkedin.com/in/Aryan-Yadav-234762292/" target="_blank" class="text-gray-700 hover:text-blue-600 transition">
+      <i class="fab fa-linkedin"></i>
+    </a>
+    <a href="mailto:aryanyadav6695@gmail.com" class="text-gray-700 hover:text-red-500 transition">
+      <i class="fas fa-envelope"></i>
+    </a>
+  </div>
+
+  <!-- Button -->
+  <button id="theme-toggle" class="bg-blue-600 text-white px-6 py-3 rounded-full hover:bg-blue-700 transition">
+    Toggle Theme
+  </button>
+</section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white text-center py-6 mt-10">
+      <p>© 2025 Aryan | Built with ❤️ using HTML, Tailwind CSS & JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
